@@ -28,3 +28,4 @@
 <lb>
 <p><right><font color="white">Using the Nintendo 3ds sound recorder and Garageband, we made the audio sound more realistic, than a cheap stock sound effect. Now with realistic other-worldly screams of bleeding to death!</p>
 <lb>
+<h3>Check out the list of enemy warriors.</h3>
