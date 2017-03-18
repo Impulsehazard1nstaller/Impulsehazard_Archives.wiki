@@ -1,6 +1,6 @@
 <h1>List of enemy warriors known at this time</h1>
 
-* <h3>Adult Pyranonic</h3>
-* <h3>Pyrax Xynaxfourm (Laser Pistol)</h3>
-* <h3>Pyrax Xynaxfourm (Heat Rifle)</h3>
-* <h3>Xzeness</h3>
+* [Adult Pyranonic](https://github.com/)
+* [Pyrax Xynaxfourm (Laser Pistol)](https://github.com/)
+* [Pyrax Xynaxfourm (Heat Rifle)](https://github.com/)
+* [Xzeness (Turret)](https://github.com/)
